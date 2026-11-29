@@ -5,7 +5,7 @@
 | 2 | ✅ USED s007 (share vs output since 2007 peak) — Coal's share of world electricity: how far has it fallen? | owid/energy-data coal_share_elec, World |
 | 3 | ✅ USED s003 (per-person CO2) — China emits the most CO2 in total, but who emits most per person? (top 10 large countries) | owid/co2-data |
 | 4 | ✅ USED s009 (generation per person, 2024) — Which country uses the most electricity per person? | owid/energy-data per_capita_electricity |
-| 5 | Nuclear: which countries rely on it most? | owid/energy-data nuclear_share_elec |
+| 5 | ⏸ RENDERED s011, NOT POSTED (push blocked 30 Nov) — Nuclear: which countries rely on it most? | owid/energy-data nuclear_share_elec |
 | 6 | Australia vs the world: how clean is our electricity? | owid/energy-data carbon_intensity_elec |
 | 7 | How much of the UK's power came from coal in 2012 vs now? | owid/energy-data |
 | 8 | Which countries have emitted the most CO2 ever (cumulative)? | owid/co2-data cumulative_co2 |
@@ -14,7 +14,7 @@
 | 11 | Gas vs coal in the US electricity mix, 2005 vs latest | owid/energy-data |
 | 12 | Who emits more: aviation or shipping? (only if a reliable dataset is reachable) | check before use |
 | 13 | Population: which countries will add the most people by 2050? | datasets/population or UN via OWID if reachable |
-| 14 | The world's most populous countries, 1950 vs today | datasets/population |
+| 14 | ⏸ RENDERED s012 (as population change 1990-2025), NOT POSTED — The world's most populous countries, 1950 vs today | datasets/population |
 | 15 | ✅ USED s008 (2023, Australia vs 10 biggest economies) — GDP per person: Australia vs the biggest economies | datasets/gdp + population |
 | 16 | Which country gets most of its energy (not just electricity) from renewables? | owid/energy-data renewables_share_energy |
 | 17 | Germany's electricity mix: 2000 vs latest | owid/energy-data |
@@ -43,7 +43,7 @@ Rule: alternate energy/climate with a non-energy topic. Rank = expected audience
 | 5 | How many hours a year do people work in different countries? | OWID annual working hours (Penn World Table) | single chart |
 | 6 | The countries where people are getting taller fastest | OWID human height (NCD-RisC) | then vs now |
 | 7 | Which countries have the most tourists per resident? | OWID / UN Tourism (check) | single chart |
-| 8 | How much has a person's income grown since 1990? Australia vs others | datasets/gdp + population | then vs now |
+| 8 | ⏸ RENDERED s010 (China/world/Australia, real GDP pc 1990-2022), NOT POSTED — How much has a person's income grown since 1990? Australia vs others | datasets/gdp + population | then vs now |
 | 9 | Fertility rate: how many countries are now below 2 children per woman? | OWID fertility (UN WPP) | counter + chart |
 | 10 | Which countries have the most people over 65? | OWID / UN WPP | single chart |
 | 11 | Internet use: how fast did the world get online? | OWID share using the internet (ITU) | line race |

@@ -1,5 +1,5 @@
 {
- "next_id": 10,
+ "next_id": 13,
  "produced": [
   "s001",
   "s002",
@@ -9,7 +9,10 @@
   "s006",
   "s007",
   "s008",
-  "s009"
+  "s009",
+  "s010",
+  "s011",
+  "s012"
  ],
  "scheduled_until_darwin": "2026-12-03",
  "posting_time_darwin": "10:37",
@@ -21,38 +24,24 @@
  "buffer_org": "6b060c81b25180b2cd3ada79",
  "experiments": {
   "E001": "silent baseline s001-s003",
-  "E002": "voice-over vs silent. 26 Nov run: E002 voice not possible: workspace proxy blocks all ElevenLabs/GCS audio download hosts (CONNECT 403 on storage.googleapis.com, elevenlabsusercontent.com, api.us.elevenlabs.io), so audio can't be muxed; no generation was run (no credits spent). s004-s006 shipped silent. Needs a different route (e.g. a run with Dan's Mac, or an allowlisted host) before E002 can start. 27 Nov run: E002 not attempted; the first 2 videos after 25 Nov were s004/s005 (voice not possible then), so s007-s009 shipped silent per the E002 rule. No ElevenLabs generation run.",
+  "E002": "voice-over vs silent. 26 Nov run: E002 voice not possible: workspace proxy blocks all ElevenLabs/GCS audio download hosts (CONNECT 403 on storage.googleapis.com, elevenlabsusercontent.com, api.us.elevenlabs.io), so audio can't be muxed; no generation was run (no credits spent). s004-s006 shipped silent. Needs a different route (e.g. a run with Dan's Mac, or an allowlisted host) before E002 can start. 27 Nov run: E002 not attempted; the first 2 videos after 25 Nov were s004/s005 (voice not possible then), so s007-s009 shipped silent per the E002 rule. No ElevenLabs generation run. 30 Nov run: not attempted (E002 slots already used by s004/s005).",
   "E006": "v2 format (punchline-first hook, motion from frame 0, sound bed, 8s) on s004-s009 vs v1 (s001-s003). Primary metric: avg watch time % and views per post at 48h. Hook and sound change together (deliberate: growth over clean attribution); review 4 Dec."
  },
  "last_run": {
-  "date": "2026-11-27",
-  "queued": {
-   "s007": "2026-12-01",
-   "s008": "2026-12-02",
-   "s009": "2026-12-03"
-  },
-  "buffer_post_ids": {
-   "s007": [
-    "6b08aad982b7c4bc165402e8",
-    "6b08aad92b711838a8bba586",
-    "6b08aada2b711838a8bba5e4"
-   ],
-   "s008": [
-    "6b08aaeb69a72ce420555638",
-    "6b08aaec2b711838a8bba987",
-    "6b08aaeccce15832d7d65477"
-   ],
-   "s009": [
-    "6b08aaedcce15832d7d654a3",
-    "6b08aaee860e3591ea332863",
-    "6b08aaee69a72ce420555787"
-   ]
-  },
+  "date": "2026-11-30",
+  "queued": {},
+  "blocked": "push 403: repo not authorised for scheduled task",
   "data": {
-   "s007": "owid-energy-data World coal_share_elec, coal_electricity (2025 early estimates)",
-   "s008": "datasets/gdp + datasets/population 2023 (latest GDP year)",
-   "s009": "owid-energy-data per_capita_electricity 2024, countries 1m+ people"
+   "s010": "owid-co2-data gdp/population (Maddison, real), 1990 vs 2022, countries 20m+",
+   "s011": "owid-energy-data nuclear_share_elec 2024, countries 20+ TWh (Ukraine missing 2023+)",
+   "s012": "datasets/population 1990 vs 2025, countries 10m+ in 2025"
   }
  },
- "format": "v2"
+ "format": "v2",
+ "pending_unposted": {
+  "note": "30 Nov run: rendered and QA-passed s010-s012 for 4-6 Dec, but git push was refused (repo not in the scheduled task's authorised repo set), so no raw URL and nothing queued in Buffer. Push these files first, confirm raw 200, then schedule.",
+  "s010": "2026-12-04",
+  "s011": "2026-12-05",
+  "s012": "2026-12-06"
+ }
 }
