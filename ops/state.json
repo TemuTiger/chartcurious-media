@@ -14,7 +14,7 @@
   "s011",
   "s012"
  ],
- "scheduled_until_darwin": "2026-12-03",
+ "scheduled_until_darwin": "2026-12-10",
  "posting_time_darwin": "10:37",
  "channels": {
   "tiktok": "6b0615b48541f09ecb92425c",
@@ -28,20 +28,35 @@
   "E006": "v2 format (punchline-first hook, motion from frame 0, sound bed, 8s) on s004-s009 vs v1 (s001-s003). Primary metric: avg watch time % and views per post at 48h. Hook and sound change together (deliberate: growth over clean attribution); review 4 Dec."
  },
  "last_run": {
-  "date": "2026-11-30",
-  "queued": {},
-  "blocked": "push 403: repo not authorised for scheduled task",
+  "date": "2026-12-07",
+  "queued": {
+   "s010": "2026-12-08",
+   "s011": "2026-12-09",
+   "s012": "2026-12-10"
+  },
   "data": {
    "s010": "owid-co2-data gdp/population (Maddison, real), 1990 vs 2022, countries 20m+",
    "s011": "owid-energy-data nuclear_share_elec 2024, countries 20+ TWh (Ukraine missing 2023+)",
    "s012": "datasets/population 1990 vs 2025, countries 10m+ in 2025"
-  }
+  },
+  "buffer_post_ids": {
+   "s010": [
+    "6b16051216d4a81b5a080d1c",
+    "6b160513e154bdb5d439807f",
+    "6b160517e154bdb5d4398910"
+   ],
+   "s011": [
+    "6b16051aae5ec0475a8249e5",
+    "6b16051dae5ec0475a824c44",
+    "6b160520e64ea5ccb4fbf5f5"
+   ],
+   "s012": [
+    "6b160522e64ea5ccb4fbf86d",
+    "6b160523e154bdb5d4399f8f",
+    "6b160524e64ea5ccb4fbfd02"
+   ]
+  },
+  "note": "7 Dec: s010-s012 (rendered 30 Nov, push blocked in scheduled run) pushed manually from a chat session and queued 8-10 Dec. Captions carry the D015 follow prompt."
  },
- "format": "v2",
- "pending_unposted": {
-  "note": "30 Nov run: rendered and QA-passed s010-s012 for 4-6 Dec, but git push was refused (repo not in the scheduled task's authorised repo set), so no raw URL and nothing queued in Buffer. Push these files first, confirm raw 200, then schedule.",
-  "s010": "2026-12-04",
-  "s011": "2026-12-05",
-  "s012": "2026-12-06"
- }
+ "format": "v2"
 }
